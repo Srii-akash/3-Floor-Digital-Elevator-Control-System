@@ -99,3 +99,20 @@ Upload the provided Arduino .ino file to your board.
 ##  Author
 
 Built as a learning project to understand embedded systems and real-world control logic.
+
+Output: 
+<img width="1600" height="1204" alt="WhatsApp Image 2026-09-26 at 10 11 16 PM (2)" src="https://github.com/user-attachments/assets/2cfd9261-af2b-448f-b06a-8ef2f88699da" />
+
+
+<img width="1600" height="1204" alt="WhatsApp Image 2026-09-26 at 10 11 17 PM (1)" src="https://github.com/user-attachments/assets/da5ec85c-8f3e-4a9a-ab36-2e5a8dd9d614" />
+
+<img width="1204" height="1600" alt="WhatsApp Image 2026-09-26 at 10 11 18 PM (1)" src="https://github.com/user-attachments/assets/66cda596-f3d9-4f56-a03d-49631793fd7c" />
+
+<img width="1204" height="1600" alt="WhatsApp Image 2026-09-26 at 10 11 18 PM" src="https://github.com/user-attachments/assets/e55f3fc0-7669-49cd-8656-34d826f60879" />
+
+<img width="1600" height="1204" alt="WhatsApp Image 2026-09-26 at 10 11 19 PM" src="https://github.com/user-attachments/assets/42e93582-2396-4659-9256-b3304791700e" />
+
+
+<img width="1600" height="1204" alt="WhatsApp Image 2026-09-26 at 10 11 17 PM" src="https://github.com/user-attachments/assets/df8d6b03-f321-4e5b-aa43-4bddef902587" />
+
+
